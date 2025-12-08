@@ -1,0 +1,21 @@
+fastapi
+uvicorn
+
+# Core ML + Embeddings
+torch
+sentence-transformers
+transformers
+numpy
+pandas
+
+# File upload + parsing
+python-multipart
+PyPDF2
+python-docx
+
+# Vector DB
+chromadb
+duckdb
+
+# (Optional but often installed automatically)
+# protobuf
