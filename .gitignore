@@ -1,28 +1,70 @@
-# Python
+# -----------------------------
+# PYTHON
+# -----------------------------
 __pycache__/
 *.py[cod]
 *.pyo
 *.pyd
 *.pyc
 *.swp
+
+# SQLite DBs (Chroma, vector DBs)
 *.sqlite3
 
-# Virtual environment
+# -----------------------------
+# VIRTUAL ENVIRONMENT
+# -----------------------------
 venv/
 .env
 
-# VS Code
+# -----------------------------
+# VS CODE
+# -----------------------------
 .vscode/
 
-# Jupyter
+# -----------------------------
+# JUPYTER
+# -----------------------------
 .ipynb_checkpoints/
 
-# OS files
+# -----------------------------
+# RAG / DATA STORAGE
+# -----------------------------
+
+# Exclude entire data folder
+data/
+
+# But allow an empty placeholder README
+!data/README.md
+
+# Vector DBs (Chroma, FAISS)
+chroma_db/
+vectorstore/
+*.npy
+*.bin
+*.faiss
+*.h5
+
+# Uploaded user data (NEVER push)
+uploaded_docs/
+uploaded_patients/
+
+# -----------------------------
+# LARGE DATASETS
+# -----------------------------
+*.csv
+*.tsv
+*.tsv.bz2
+*.json
+
+# -----------------------------
+# LOGS + CACHE
+# -----------------------------
+*.log
+*.cache
+
+# -----------------------------
+# OS FILES
+# -----------------------------
 .DS_Store
 Thumbs.db
-
-# Logs
-*.log
-
-# ChromaDB persistence (optional if you want local DB ignored)
-vectorstore/

@@ -45,5 +45,5 @@ DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 # Ollama LLM (local model)
 # Make sure to run:  ollama pull llama3
 # -------------------------------------------------------------------
-OLLAMA_MODEL = "llama3.2:latest"
+OLLAMA_MODEL = "deepseek-r1:7b"
 
