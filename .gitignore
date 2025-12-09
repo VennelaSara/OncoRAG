@@ -34,7 +34,7 @@ venv/
 # Exclude entire data folder
 data/
 
-# But allow an empty placeholder README
+# Allow placeholder README only
 !data/README.md
 
 # Vector DBs (Chroma, FAISS)
@@ -45,10 +45,7 @@ vectorstore/
 *.faiss
 *.h5
 
-
-data/
-
-# Uploaded user data (NEVER push)
+# Uploaded user data
 uploaded_docs/
 uploaded_patients/
 
