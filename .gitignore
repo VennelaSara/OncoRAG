@@ -45,6 +45,9 @@ vectorstore/
 *.faiss
 *.h5
 
+
+data/
+
 # Uploaded user data (NEVER push)
 uploaded_docs/
 uploaded_patients/
