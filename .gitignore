@@ -68,3 +68,8 @@ uploaded_patients/
 # -----------------------------
 .DS_Store
 Thumbs.db
+
+# Block specific large files
+data/3487685/expression-matrix.tsv.bz2
+data/3487685/mutation-matrix.tsv/mutation-matrix.tsv
+data/3487685/expression-matrix.tsv/expression-matrix.tsv
